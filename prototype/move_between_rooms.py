@@ -1,3 +1,22 @@
+# Display the player's current room.
+print('\nYou are in the', current_room)
+
+# Get the player's command.
+command = input('Enter a direction (north, south, east, west) or exit: ').lower()
+
+# Exit the game.
+if command == 'exit':
+    current_room = 'exit'
+    print('Thank you for playing! Goodbye!')
+
+# Move the player if the direction is valid for the current room.
+elif command in rooms[current_room]:
+    current_room = rooms[current_room][command]
+    print('You move to the', current_room)
+
+# Handle invalid directions or commands.
+else:
+    print('Invalid command. You cannot go that way. Please try again.')
 """Module Six Milestone starter for the simplified movement prototype."""
 
 # A dictionary for the simplified dragon text game.
