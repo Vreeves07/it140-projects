@@ -1,4 +1,43 @@
-# Project One Get-Item Pseudocode
+# Project One Get-Item Get Item Pseudocode – Haunted Mansion
+
+START
+
+Create an empty inventory list to store collected items.
+Create a dictionary named room_items that stores the item located in each room.
+WHILE game_over is FALSE:
+
+a. Display the current room.
+
+b. IF the current room contains an item that has not been collected:
+
+Display the item available in the room.
+Prompt the player: "Enter 'get' followed by the item name to collect it."
+Get the player's input.
+Convert the input to lowercase.
+IF the command starts with "get":
+Extract the item name from the command.
+IF the item name matches the item in the current room AND the item is not already in the inventory:
+Add the item to the inventory list.
+Remove the item from the current room's available items.
+Display "You collected [item name]!"
+Display the current inventory.
+ELSE IF the item is already in the inventory:
+Display "You have already collected this item."
+ELSE:
+Display "That item is not in this room. Try again."
+ELSE:
+Display "Invalid item command. Enter get followed by the item name."
+
+c. ELSE:
+
+Display "There are no items available in this room."
+
+d. IF the inventory contains all seven items:
+
+Display "You have collected all seven magical objects!"
+END WHILE
+
+ENDPseudocode
 #
 # Graded checkpoint: Module Five Project One
 # Later use: get-item and inventory design for M7 Project Two
