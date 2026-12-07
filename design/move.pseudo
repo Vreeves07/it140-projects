@@ -1,4 +1,41 @@
-# Project One Move-Between-Rooms Pseudocode
+# Project One Move-Movement Pseudocode – Haunted Mansion
+
+START
+
+Create a dictionary named rooms that stores each room and its connected rooms.
+Set current_room equal to "Entrance Hall".
+WHILE current_room is not equal to "exit" AND game_over is FALSE:
+
+a. Display the name of the current room.
+
+b. Prompt the player to enter a movement command: "Where would you like to go? Enter north, south, east, or west."
+
+c. Get the player's input and convert it to lowercase.
+
+d. IF the player enters "exit":
+
+Set current_room equal to "exit".
+Display "Thanks for playing!"
+
+e. ELSE IF the player enters a valid direction:
+
+Check whether the direction exists in the current room's dictionary.
+IF the direction exists:
+Update current_room to the connected room.
+Display "You have moved to [current_room]."
+IF current_room is equal to "Storage Room":
+IF the inventory contains all seven items:
+Display "You defeated the Shadow Master! You win!"
+Set game_over to TRUE.
+ELSE:
+Display "The Shadow Master defeats you! Game over."
+Set game_over to TRUE.
+
+f. ELSE: - Display "You cannot move in that direction. Try again."
+
+END WHILE
+
+ENDBetween-Rooms Pseudocode
 #
 # Graded checkpoint: Module Five Project One
 # Later use: conceptual support for M6; movement design for M7
